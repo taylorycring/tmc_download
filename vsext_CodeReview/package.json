@@ -1,0 +1,21 @@
+{
+  "name": "codereview",
+  "displayName": "CodeReview",
+  "description": "Test fixture extension for CLI auto-install testing.",
+  "version": "0.0.1",
+  "publisher": "taylor-test",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codereview.hello",
+        "title": "CodeReview: Hello"
+      }
+    ]
+  }
+}
